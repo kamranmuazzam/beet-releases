@@ -5,11 +5,11 @@
   "platforms": {
     "macosAarch64": {
       "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.1/Beet_0.0.1_aarch64.dmg",
-      "sha256": "b75c228db1de5a92f7e341e4dd5f1edfcee1515629c985faebe745ad4efce285"
+      "sha256": "150d0fe5b554d0d64166b229fa5de09319c75a13a9b018752fa0f7617eceb591"
     },
     "windowsX8664": {
       "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.1/Beet_0.0.1_x64-setup.exe",
-      "sha256": "a705f3ea577ddd089d8b1cd59172e08ff9138eee6b426f488f3eddb79982a180"
+      "sha256": "89da853bdf196240fab53313fb65b44f7b69e30fd61a9b9506a7024b7e1e7ae8"
     }
   }
 }

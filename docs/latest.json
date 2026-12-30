@@ -1,15 +1,15 @@
 {
-  "version": "0.0.1",
+  "version": "0.0.2",
   "mandatory": false,
-  "notes": "Beet v0.0.1 initial enterprise release for macOS and Windows.",
+  "notes": "Beet v0.0.2 initial enterprise release for macOS and Windows.",
   "platforms": {
     "macosAarch64": {
-      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.1/Beet_0.0.1_aarch64.dmg",
-      "sha256": "150d0fe5b554d0d64166b229fa5de09319c75a13a9b018752fa0f7617eceb591"
+      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.2/Beet_0.0.2_aarch64.dmg",
+      "sha256": "c9ea3980fa8fc673592a4ebaedf3b9df2e0f2372bb54fadab9a8e0fc202afeff"
     },
     "windowsX8664": {
-      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.1/Beet_0.0.1_x64-setup.exe",
-      "sha256": "89da853bdf196240fab53313fb65b44f7b69e30fd61a9b9506a7024b7e1e7ae8"
+      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.2/Beet_0.0.2_x64-setup.exe",
+      "sha256": "d3d883cf6ed60913fe907a1dd6f054c34575a99bb3272e53665d26527fa37929"
     }
   }
 }

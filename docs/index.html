@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beet — Enterprise Video Meetings</title>
+  <meta name="description" content="Beet delivers encrypted enterprise video meetings, screen sharing, and local recording on Windows, macOS, and the web." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="./">
+        <img src="assets/logo.png" width="22" height="22" alt="Beet" />
+        <span>Beet</span>
+      </a>
+      <nav class="masthead-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="app/">Join in Browser</a>
+        <a class="btn-primary" href="download/">Download v0.0.1</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-pill">
+          <span id="version-badge">v0.0.1</span>
+          <span>•</span>
+          <span>Windows &amp; macOS + Browser Guest</span>
+        </div>
+        <h1>Enterprise video meetings, without central servers</h1>
+        <p class="hero-sub">
+          Host encrypted meetings with screen sharing, gallery &amp; speaker views, waiting rooms, team chat, and automatic MP4 recording — right from your desktop or browser.
+        </p>
+        <div class="hero-actions">
+          <a id="hero-dl-btn" class="btn-primary" href="download/">Download Beet</a>
+          <a class="btn-secondary" href="app/">Launch Web Guest</a>
+          <a class="btn-secondary" href="#install">Quick Terminal Install</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="band">
+      <div class="wrap">
+        <h2 class="section-title">Built for seamless team meetings</h2>
+        <p class="section-sub">Zero server setup required for hosts or guests.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>HD Video &amp; Screen Share</h3>
+            <p>Adaptive Gallery and Speaker layouts with active-speaker focus, reactions, and instant screen sharing.</p>
+          </div>
+          <div class="card">
+            <h3>Host &amp; Lobby Controls</h3>
+            <p>Waiting rooms, room lock, mute all, co-host delegation, and real-time meeting chat with file sharing.</p>
+          </div>
+          <div class="card">
+            <h3>Local Segmented Recording</h3>
+            <p>Recordings capture resilient 10-second chunks locally and merge into clean MP4 files after the call.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="band band-alt">
+      <div class="wrap">
+        <h2 class="section-title">Download &amp; Install (v0.0.1)</h2>
+        <p class="section-sub">Choose your platform installer or run the one-line setup command.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>macOS (Apple Silicon)</h3>
+            <p>Downloads and installs Beet.app to /Applications automatically.</p>
+            <div style="display: flex; gap: 8px; margin-bottom: 14px;">
+              <a class="btn-primary" href="download/mac/">Download .dmg</a>
+            </div>
+            <div class="code-block">curl -fsSL https://kamranmuazzam.github.io/beet-releases/install.sh | bash</div>
+          </div>
+
+          <div class="card">
+            <h3>Windows (x64)</h3>
+            <p>Standard setup installer for Windows 10 &amp; 11 (non-admin supported).</p>
+            <div style="display: flex; gap: 8px; margin-bottom: 14px;">
+              <a class="btn-primary" href="download/windows/">Download .exe</a>
+            </div>
+            <div class="code-block">irm https://kamranmuazzam.github.io/beet-releases/install.ps1 | iex</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon-inner">
+      <span>© 2026 Kamran Muazzam · Beet</span>
+      <span><a href="https://github.com/kamranmuazzam/beet-releases/releases">GitHub Releases</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var btn = document.getElementById("hero-dl-btn");
+      if (/Win/i.test(ua)) {
+        btn.href = "download/windows/";
+        btn.textContent = "Download for Windows";
+      } else if (/Mac/i.test(ua) && !/iPhone|iPad|iPod/i.test(ua)) {
+        btn.href = "download/mac/";
+        btn.textContent = "Download for Mac";
+      }
+      fetch("latest.json")
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (d && d.version) {
+            document.getElementById("version-badge").textContent = "v" + d.version;
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>

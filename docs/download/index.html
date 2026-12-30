@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Download Beet</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="../">
+        <img src="../assets/logo.png" width="22" height="22" alt="Beet" />
+        <span>Beet</span>
+      </a>
+      <nav class="masthead-nav">
+        <a href="../">Overview</a>
+        <a href="../app/">Join in Browser</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="band">
+    <div class="wrap-narrow">
+      <div class="card">
+        <h1 style="margin: 0 0 8px; color: var(--ink-strong); font-size: 22px;" id="dl-title">Downloading Beet</h1>
+        <p id="dl-sub">Preparing your download...</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a id="dl-win" class="btn-primary" href="https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_x64-setup.exe">Download for Windows (.exe)</a>
+          <a id="dl-mac" class="btn-secondary" href="https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_aarch64.dmg">Download for Mac (.dmg)</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isWin = /Win/i.test(ua);
+      var isMac = /Mac/i.test(ua) && !/iPhone|iPad|iPod/i.test(ua);
+      fetch("../latest.json")
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          var winUrl = (d.platforms && d.platforms.windowsX8664 && d.platforms.windowsX8664.url) || document.getElementById("dl-win").href;
+          var macUrl = (d.platforms && d.platforms.macosAarch64 && d.platforms.macosAarch64.url) || document.getElementById("dl-mac").href;
+          document.getElementById("dl-win").href = winUrl;
+          document.getElementById("dl-mac").href = macUrl;
+          if (isWin) {
+            document.getElementById("dl-title").textContent = "Downloading Beet for Windows (v" + d.version + ")";
+            document.getElementById("dl-sub").textContent = "Run Beet_x64-setup.exe once downloaded.";
+            window.location.href = winUrl;
+          } else if (isMac) {
+            document.getElementById("dl-title").textContent = "Downloading Beet for macOS (v" + d.version + ")";
+            document.getElementById("dl-sub").textContent = "Open Beet_aarch64.dmg and drag Beet to Applications.";
+            window.location.href = macUrl;
+          } else {
+            document.getElementById("dl-title").textContent = "Download Beet v" + d.version;
+            document.getElementById("dl-sub").textContent = "Select Windows or macOS above.";
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Download Beet for macOS</title>
+  <link rel="icon" type="image/png" href="../../assets/logo.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <main class="band">
+    <div class="wrap-narrow">
+      <div class="card">
+        <h1 style="margin: 0 0 8px; color: var(--ink-strong); font-size: 20px;">Downloading Beet for macOS</h1>
+        <p>Open the downloaded <code>.dmg</code> and drag Beet into Applications, or run:</p>
+        <div class="code-block" style="margin-bottom: 16px;">curl -fsSL https://kamranmuazzam.github.io/beet-releases/install.sh | bash</div>
+        <a id="mac-link" class="btn-primary" href="https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_aarch64.dmg">Direct Download (.dmg)</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    fetch("../../latest.json")
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        var url = (d.platforms && d.platforms.macosAarch64 && d.platforms.macosAarch64.url) || document.getElementById("mac-link").href;
+        document.getElementById("mac-link").href = url;
+        window.location.href = url;
+      })
+      .catch(function () {});
+  </script>
+</body>
+</html>

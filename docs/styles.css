@@ -1,0 +1,250 @@
+:root {
+  --bg: #181818;
+  --surface: #1f1f1f;
+  --surface-alt: #252526;
+  --border: #2b2b2b;
+  --ink: #cccccc;
+  --ink-strong: #ffffff;
+  --ink-muted: #9d9d9d;
+  --accent: #0078d4;
+  --accent-hover: #026ec1;
+  --beet: #c93b6b;
+  --code-bg: #141414;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: #4daafc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.wrap-narrow {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.masthead {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.masthead-inner {
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-strong);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.masthead-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+}
+
+.masthead-nav a {
+  color: var(--ink-muted);
+}
+
+.masthead-nav a:hover {
+  color: var(--ink-strong);
+  text-decoration: none;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 18px;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none !important;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+.btn-secondary {
+  background: #313131;
+  border-color: #3c3c3c;
+  color: var(--ink);
+}
+
+.btn-secondary:hover {
+  background: #3c3c3c;
+  color: var(--ink-strong);
+}
+
+.hero {
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 3px;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  margin: 0 0 14px;
+  color: var(--ink-strong);
+  font-size: 34px;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  max-width: 700px;
+}
+
+.hero-sub {
+  margin: 0 0 26px;
+  color: var(--ink-muted);
+  font-size: 15px;
+  max-width: 620px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.band {
+  padding: 48px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.band-alt {
+  background: var(--surface);
+}
+
+.section-title {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+.section-sub {
+  margin: 0 0 24px;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: var(--ink-strong);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card p {
+  margin: 0 0 14px;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.code-block {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 10px 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: #e6edf3;
+  overflow-x: auto;
+  white-space: nowrap;
+  user-select: all;
+}
+
+.colophon {
+  padding: 24px 0;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.colophon-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}

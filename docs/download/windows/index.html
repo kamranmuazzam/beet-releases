@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Download Beet for Windows</title>
+  <link rel="icon" type="image/png" href="../../assets/logo.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <main class="band">
+    <div class="wrap-narrow">
+      <div class="card">
+        <h1 style="margin: 0 0 8px; color: var(--ink-strong); font-size: 20px;">Downloading Beet for Windows</h1>
+        <p>Run the downloaded setup executable, or install from PowerShell:</p>
+        <div class="code-block" style="margin-bottom: 16px;">irm https://kamranmuazzam.github.io/beet-releases/install.ps1 | iex</div>
+        <a id="win-link" class="btn-primary" href="https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_x64-setup.exe">Direct Download (.exe)</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    fetch("../../latest.json")
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        var url = (d.platforms && d.platforms.windowsX8664 && d.platforms.windowsX8664.url) || document.getElementById("win-link").href;
+        document.getElementById("win-link").href = url;
+        window.location.href = url;
+      })
+      .catch(function () {});
+  </script>
+</body>
+</html>

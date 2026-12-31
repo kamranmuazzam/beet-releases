@@ -4,14 +4,14 @@
 
 .USAGE
   # Automatic zero-click install / update (Command Prompt or PowerShell, non-admin works):
-  powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://kamranmuazzam.github.io/beet-releases/install.ps1 | iex"
+  powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://beet.natds.com/install.ps1 | iex"
 
   # PowerShell shorthand:
-  irm https://kamranmuazzam.github.io/beet-releases/install.ps1 | iex
+  irm https://beet.natds.com/install.ps1 | iex
 
   # Optional actions (repair / uninstall / interactive menu / status):
-  $env:BEET_ACTION = 'repair'; irm https://kamranmuazzam.github.io/beet-releases/install.ps1 | iex
-  $env:BEET_ACTION = 'menu'; irm https://kamranmuazzam.github.io/beet-releases/install.ps1 | iex
+  $env:BEET_ACTION = 'repair'; irm https://beet.natds.com/install.ps1 | iex
+  $env:BEET_ACTION = 'menu'; irm https://beet.natds.com/install.ps1 | iex
 
   # Local file execution:
   .\scripts\install.ps1 -Action auto|install|update|repair|uninstall|status|menu [-Yes] [-NoLaunch] [-PurgeData]
@@ -28,7 +28,7 @@ $ErrorActionPreference = 'Stop'
 try { [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false) } catch {}
 try { [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12 } catch {}
 
-$ManifestUrl = 'https://kamranmuazzam.github.io/beet-releases/latest.json'
+$ManifestUrl = 'https://beet.natds.com/latest.json'
 $FallbackExeUrl = 'https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_x64-setup.exe'
 $FillChar = [string][char]0x2588
 $EmptyChar = [string][char]0x2591

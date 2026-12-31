@@ -4,11 +4,11 @@ set -euo pipefail
 # Beet Interactive Installer, Updater, Repair & Uninstaller for macOS.
 #
 # Usage:
-#   curl -fsSL https://kamranmuazzam.github.io/beet-releases/install.sh | bash
-#   curl -fsSL https://kamranmuazzam.github.io/beet-releases/install.sh | bash -s -- --repair
-#   curl -fsSL https://kamranmuazzam.github.io/beet-releases/install.sh | bash -s -- --menu
+#   curl -fsSL https://beet.natds.com/install.sh | bash
+#   curl -fsSL https://beet.natds.com/install.sh | bash -s -- --repair
+#   curl -fsSL https://beet.natds.com/install.sh | bash -s -- --menu
 
-MANIFEST_URL="https://kamranmuazzam.github.io/beet-releases/latest.json"
+MANIFEST_URL="https://beet.natds.com/latest.json"
 FALLBACK_DMG_URL="https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_aarch64.dmg"
 BUNDLE_ID="com.kamranmuazzam.beet"
 APP_NAME="Beet.app"

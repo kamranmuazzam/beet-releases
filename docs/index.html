@@ -17,9 +17,11 @@
       </a>
       <nav class="masthead-nav" aria-label="Primary">
         <a href="#features">Features</a>
-        <a href="#install">Download</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#install">Install</a>
+        <a href="assets/Beet_v0.0.4_User_Guide.pdf" target="_blank" rel="noopener noreferrer">User Guide</a>
         <a href="app/">Join in Browser</a>
-        <a class="btn-primary" href="download/">Download v0.0.4</a>
+        <a class="btn-primary" href="#install">Install v0.0.4</a>
       </nav>
     </div>
   </header>
@@ -37,8 +39,33 @@
           Meet with HD video, instant screen sharing, team chat, waiting rooms, and easy recording — on desktop or straight in your browser.
         </p>
         <div class="hero-actions">
-          <a id="hero-dl-btn" class="btn-primary" href="download/">Download Beet</a>
+          <button type="button" id="hero-copy-btn" class="btn-primary" data-copy="irm https://beet.natds.com/install.ps1 | iex">Copy Install Command</button>
           <a class="btn-secondary" href="app/">Open in Browser</a>
+          <a class="btn-secondary" href="assets/Beet_v0.0.4_User_Guide.pdf" target="_blank" rel="noopener noreferrer">User Guide (PDF)</a>
+        </div>
+
+        <div class="hero-cmd-strip" aria-label="Primary copy-paste install command">
+          <div class="cmd-bar">
+            <span id="hero-cmd-label">Recommended · Paste in Windows PowerShell (or see Mac Terminal below)</span>
+            <button type="button" class="cmd-copy" id="hero-cmd-copy" data-copy="irm https://beet.natds.com/install.ps1 | iex">Copy</button>
+          </div>
+          <pre class="cmd-pre"><code id="hero-cmd-code">irm https://beet.natds.com/install.ps1 | iex</code></pre>
+        </div>
+
+        <div class="app-window" role="region" aria-label="Beet v0.0.4 desktop workspace preview">
+          <div class="app-chrome">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <div class="app-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span>Beet v0.0.4 — Video Meetings</span>
+            </div>
+            <span id="chrome-ver-badge">Desktop &amp; Web</span>
+          </div>
+          <img
+            src="assets/beet-home-preview.png"
+            width="2720"
+            height="1680"
+            alt="Beet v0.0.4 home dashboard with New Meeting, Join by ID, upcoming meetings, and saved recordings"
+          />
         </div>
       </div>
     </section>
@@ -50,59 +77,108 @@
         <div class="grid-3">
           <div class="card">
             <h3>HD Video &amp; Screen Share</h3>
-            <p>Clear video with Gallery and Speaker layouts, reactions, and one-click screen sharing.</p>
+            <p>Clear video with Gallery and Speaker layouts, reactions, raise hand, and one-click screen sharing.</p>
           </div>
           <div class="card">
             <h3>Host &amp; Lobby Controls</h3>
             <p>Waiting rooms, room lock, mute all, co-hosts, and meeting chat with file sharing.</p>
           </div>
           <div class="card">
-            <h3>Easy Meeting Recording</h3>
-            <p>Record meetings straight to your computer and replay or share them right after the call.</p>
+            <h3>Accounts, Plans &amp; Recording</h3>
+            <p>Sign in with Google or email, choose Free to Enterprise plans, and record meetings cleanly as MP4.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="install" class="band band-alt">
+    <section id="screenshots" class="band band-alt">
       <div class="wrap">
-        <h2 class="section-title">Download Beet (v0.0.4)</h2>
-        <p class="section-sub">Choose your computer to download the app, or join from your browser anytime.</p>
+        <h2 class="section-title">Inside Beet v0.0.4</h2>
+        <p class="section-sub">Clean meeting controls, pre-join camera/mic setup, accounts &amp; plans, and automatic background updates.</p>
+        <div class="shots-grid">
+          <article class="shot-card">
+            <img src="assets/beet-meeting-preview.png" alt="Beet Active Meeting Room in Gallery view with live recording and chat drawer" loading="lazy" />
+            <div class="shot-card-body">
+              <h3>Gallery View, Recording &amp; Meeting Chat</h3>
+              <p>Adaptive participant tiles with active speaker border, raised hand badges, local MP4 recording, and sidebar chat.</p>
+            </div>
+          </article>
+          <article class="shot-card">
+            <img src="assets/beet-lobby-preview.png" alt="Beet Pre-Join Lobby with mic meter, background blur, and share link" loading="lazy" />
+            <div class="shot-card-body">
+              <h3>Pre-Join Lobby &amp; Device Check</h3>
+              <p>Check mic levels, choose camera &amp; audio devices, toggle blur, and share a browser guest link before joining.</p>
+            </div>
+          </article>
+          <article class="shot-card">
+            <img src="assets/beet-settings-plans.png" alt="Beet Settings & Account view showing v0.0.4 updates and Free, Plus, Pro, and Enterprise plans" loading="lazy" />
+            <div class="shot-card-body">
+              <h3>Accounts, Plans &amp; Silent Auto-Updates</h3>
+              <p>Sign in with Google or email, track your current version (<code>v0.0.4</code>), and restart seamlessly when updates finish staging.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="band">
+      <div class="wrap">
+        <h2 class="section-title">Install Beet in one command (v0.0.4)</h2>
+        <p class="section-sub">Primary method: copy and paste into Microsoft PowerShell (Windows) or Terminal (macOS), or join anytime from your browser.</p>
 
         <div class="grid-2">
-          <div class="card">
-            <h3>Mac</h3>
-            <p>For Mac computers with Apple Silicon.</p>
-            <div style="display: flex; gap: 8px;">
-              <a class="btn-primary" href="download/mac/">Download for Mac</a>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Windows</h3>
-            <p>For Windows 10 &amp; 11.</p>
-            <div style="display: flex; gap: 8px;">
-              <a class="btn-primary" href="download/windows/">Download for Windows</a>
-            </div>
-          </div>
-        </div>
-
-        <details class="cli-details">
-          <summary>Install from Terminal (macOS) or Microsoft PowerShell (Windows)</summary>
-          <div class="cli-grid">
+          <div class="card" id="install-win-card">
+            <h3>Windows 10 &amp; 11 · PowerShell <span class="os-pill" id="win-os-pill" hidden>Recommended for you</span></h3>
+            <p>Press <strong>Windows</strong>, type <strong>PowerShell</strong>, paste and press Enter. Installs without admin rights and launches Beet.</p>
             <div class="cmd-box">
               <div class="cmd-bar">
-                <span>macOS · Terminal</span>
+                <span>Microsoft PowerShell</span>
+                <button type="button" class="cmd-copy" data-copy="irm https://beet.natds.com/install.ps1 | iex">Copy</button>
+              </div>
+              <pre class="cmd-pre"><code>irm https://beet.natds.com/install.ps1 | iex</code></pre>
+            </div>
+            <p class="cli-hint">Repair or uninstall: <code>$env:BEET_ACTION='menu'; irm https://beet.natds.com/install.ps1 | iex</code></p>
+          </div>
+
+          <div class="card" id="install-mac-card">
+            <h3>macOS (Apple Silicon) · Terminal <span class="os-pill" id="mac-os-pill" hidden>Recommended for you</span></h3>
+            <p>Press <strong>Cmd + Space</strong>, type <strong>Terminal</strong>, paste and press Return. Installs and configures Beet automatically.</p>
+            <div class="cmd-box">
+              <div class="cmd-bar">
+                <span>macOS Terminal</span>
                 <button type="button" class="cmd-copy" data-copy="curl -fsSL https://beet.natds.com/install.sh | bash">Copy</button>
               </div>
               <pre class="cmd-pre"><code>curl -fsSL https://beet.natds.com/install.sh | bash</code></pre>
             </div>
+            <p class="cli-hint">Repair or uninstall: <code>curl -fsSL https://beet.natds.com/install.sh | bash -s -- --menu</code></p>
+          </div>
+        </div>
+
+        <div class="cli-details" style="margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+          <div>
+            <strong>Need the Beet handbook or browser access?</strong>
+            <span style="color: var(--ink-muted); font-size: 13px;"> Read the v0.0.4 User Guide PDF or join in any web browser.</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a class="btn-primary" href="assets/Beet_v0.0.4_User_Guide.pdf" target="_blank" rel="noopener noreferrer">Open User Guide (v0.0.4 PDF)</a>
+            <a class="btn-secondary" href="app/">Join in Browser</a>
+          </div>
+        </div>
+
+        <details class="cli-details">
+          <summary>Alternative: Direct installer downloads (.exe / .dmg)</summary>
+          <div class="cli-grid">
             <div class="cmd-box">
-              <div class="cmd-bar">
-                <span>Windows · Microsoft PowerShell</span>
-                <button type="button" class="cmd-copy" data-copy="irm https://beet.natds.com/install.ps1 | iex">Copy</button>
+              <div class="cmd-bar"><span>Windows 10 &amp; 11 Setup (.exe)</span></div>
+              <div style="padding: 12px;">
+                <a class="btn-secondary" href="download/windows/">Download Beet_x64-setup.exe</a>
               </div>
-              <pre class="cmd-pre"><code>irm https://beet.natds.com/install.ps1 | iex</code></pre>
+            </div>
+            <div class="cmd-box">
+              <div class="cmd-bar"><span>macOS Disk Image (.dmg)</span></div>
+              <div style="padding: 12px;">
+                <a class="btn-secondary" href="download/mac/">Download Beet_aarch64.dmg</a>
+              </div>
             </div>
           </div>
         </details>
@@ -113,21 +189,49 @@
   <footer class="colophon">
     <div class="wrap colophon-inner">
       <span>Copyright © 2027 NATDS · Beet</span>
-      <span><a href="download/">Download App</a></span>
+      <div style="display: flex; gap: 16px;">
+        <a href="assets/Beet_v0.0.4_User_Guide.pdf" target="_blank" rel="noopener noreferrer">User Guide (PDF)</a>
+        <a href="app/">Join in Browser</a>
+        <a href="download/">Direct Downloads</a>
+      </div>
     </div>
   </footer>
 
   <script>
     (function () {
       var ua = navigator.userAgent || "";
-      var btn = document.getElementById("hero-dl-btn");
-      if (/Win/i.test(ua)) {
-        btn.href = "download/windows/";
-        btn.textContent = "Download for Windows";
-      } else if (/Mac/i.test(ua) && !/iPhone|iPad|iPod/i.test(ua)) {
-        btn.href = "download/mac/";
-        btn.textContent = "Download for Mac";
+      var plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+      var isWin = /Win/i.test(plat) || /Windows/i.test(ua);
+      var isMac = /Mac/i.test(plat) && !/iPhone|iPad|iPod/i.test(ua);
+
+      var winCmd = "irm https://beet.natds.com/install.ps1 | iex";
+      var macCmd = "curl -fsSL https://beet.natds.com/install.sh | bash";
+
+      var heroCopyBtn = document.getElementById("hero-copy-btn");
+      var heroCmdLabel = document.getElementById("hero-cmd-label");
+      var heroCmdCopy = document.getElementById("hero-cmd-copy");
+      var heroCmdCode = document.getElementById("hero-cmd-code");
+      var winPill = document.getElementById("win-os-pill");
+      var macPill = document.getElementById("mac-os-pill");
+      var winCard = document.getElementById("install-win-card");
+      var macCard = document.getElementById("install-mac-card");
+
+      if (isWin) {
+        if (heroCopyBtn) { heroCopyBtn.setAttribute("data-copy", winCmd); heroCopyBtn.textContent = "Copy PowerShell Command"; }
+        if (heroCmdLabel) heroCmdLabel.textContent = "Windows · Paste in Microsoft PowerShell (no admin needed)";
+        if (heroCmdCopy) heroCmdCopy.setAttribute("data-copy", winCmd);
+        if (heroCmdCode) heroCmdCode.textContent = winCmd;
+        if (winPill) winPill.removeAttribute("hidden");
+        if (winCard) winCard.style.order = "-1";
+      } else if (isMac) {
+        if (heroCopyBtn) { heroCopyBtn.setAttribute("data-copy", macCmd); heroCopyBtn.textContent = "Copy Terminal Command"; }
+        if (heroCmdLabel) heroCmdLabel.textContent = "macOS · Paste in Terminal (Cmd + Space → Terminal)";
+        if (heroCmdCopy) heroCmdCopy.setAttribute("data-copy", macCmd);
+        if (heroCmdCode) heroCmdCode.textContent = macCmd;
+        if (macPill) macPill.removeAttribute("hidden");
+        if (macCard) macCard.style.order = "-1";
       }
+
       document.querySelectorAll("[data-copy]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var text = btn.getAttribute("data-copy");
@@ -140,11 +244,14 @@
           }
         });
       });
-      fetch("latest.json")
-        .then(function (r) { return r.json(); })
+
+      fetch("latest.json?t=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) {
           if (d && d.version) {
             document.getElementById("version-badge").textContent = "v" + d.version;
+            var cv = document.getElementById("chrome-ver-badge");
+            if (cv) cv.textContent = "v" + d.version + " · Desktop & Web";
           }
         })
         .catch(function () {});

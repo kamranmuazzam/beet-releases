@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Beet — Enterprise Video Meetings</title>
-  <meta name="description" content="Beet delivers encrypted enterprise video meetings, screen sharing, and local recording on Windows, macOS, and the web." />
+  <title>Beet — Video Meetings</title>
+  <meta name="description" content="Beet makes video meetings, screen sharing, and recording simple on Mac, Windows, and in your browser." />
   <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -17,9 +17,9 @@
       </a>
       <nav class="masthead-nav" aria-label="Primary">
         <a href="#features">Features</a>
-        <a href="#install">Install</a>
+        <a href="#install">Download</a>
         <a href="app/">Join in Browser</a>
-        <a class="btn-primary" href="download/">Download v0.0.3</a>
+        <a class="btn-primary" href="download/">Download v0.0.4</a>
       </nav>
     </div>
   </header>
@@ -28,38 +28,37 @@
     <section class="hero">
       <div class="wrap">
         <div class="hero-pill">
-          <span id="version-badge">v0.0.3</span>
+          <span id="version-badge">v0.0.4</span>
           <span>•</span>
-          <span>Windows &amp; macOS + Browser Guest</span>
+          <span>Mac, Windows &amp; Web Browser</span>
         </div>
-        <h1>Enterprise video meetings, without central servers</h1>
+        <h1>Simple, clear video meetings for your team</h1>
         <p class="hero-sub">
-          Host encrypted meetings with screen sharing, gallery &amp; speaker views, waiting rooms, team chat, and automatic MP4 recording — right from your desktop or browser.
+          Meet with HD video, instant screen sharing, team chat, waiting rooms, and easy recording — on desktop or straight in your browser.
         </p>
         <div class="hero-actions">
           <a id="hero-dl-btn" class="btn-primary" href="download/">Download Beet</a>
-          <a class="btn-secondary" href="app/">Launch Web Guest</a>
-          <a class="btn-secondary" href="#install">Quick Terminal Install</a>
+          <a class="btn-secondary" href="app/">Open in Browser</a>
         </div>
       </div>
     </section>
 
     <section id="features" class="band">
       <div class="wrap">
-        <h2 class="section-title">Built for seamless team meetings</h2>
-        <p class="section-sub">Zero server setup required for hosts or guests.</p>
+        <h2 class="section-title">Everything your team needs to meet</h2>
+        <p class="section-sub">Start or join a meeting in seconds from any device.</p>
         <div class="grid-3">
           <div class="card">
             <h3>HD Video &amp; Screen Share</h3>
-            <p>Adaptive Gallery and Speaker layouts with active-speaker focus, reactions, and instant screen sharing.</p>
+            <p>Clear video with Gallery and Speaker layouts, reactions, and one-click screen sharing.</p>
           </div>
           <div class="card">
             <h3>Host &amp; Lobby Controls</h3>
-            <p>Waiting rooms, room lock, mute all, co-host delegation, and real-time meeting chat with file sharing.</p>
+            <p>Waiting rooms, room lock, mute all, co-hosts, and meeting chat with file sharing.</p>
           </div>
           <div class="card">
-            <h3>Local Segmented Recording</h3>
-            <p>Recordings capture resilient 10-second chunks locally and merge into clean MP4 files after the call.</p>
+            <h3>Easy Meeting Recording</h3>
+            <p>Record meetings straight to your computer and replay or share them right after the call.</p>
           </div>
         </div>
       </div>
@@ -67,26 +66,32 @@
 
     <section id="install" class="band band-alt">
       <div class="wrap">
-        <h2 class="section-title">Download &amp; Install (v0.0.3)</h2>
-        <p class="section-sub">Choose your platform installer or run the one-line setup command.</p>
+        <h2 class="section-title">Download Beet (v0.0.4)</h2>
+        <p class="section-sub">Choose your computer to download the app, or join from your browser anytime.</p>
 
         <div class="grid-2">
           <div class="card">
-            <h3>macOS (Apple Silicon)</h3>
-            <p>Downloads and installs Beet.app to /Applications automatically.</p>
-            <div style="display: flex; gap: 8px; margin-bottom: 14px;">
-              <a class="btn-primary" href="download/mac/">Download .dmg</a>
+            <h3>Mac</h3>
+            <p>For Mac computers with Apple Silicon.</p>
+            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+              <a class="btn-primary" href="download/mac/">Download for Mac</a>
             </div>
-            <div class="code-block">curl -fsSL https://beet.natds.com/install.sh | bash</div>
+            <details style="font-size: 12px; opacity: 0.85;">
+              <summary style="cursor: pointer;">Terminal install (optional)</summary>
+              <div class="code-block" style="margin-top: 8px;">curl -fsSL https://beet.natds.com/install.sh | bash</div>
+            </details>
           </div>
 
           <div class="card">
-            <h3>Windows (x64)</h3>
-            <p>Standard setup installer for Windows 10 &amp; 11 (non-admin supported).</p>
-            <div style="display: flex; gap: 8px; margin-bottom: 14px;">
-              <a class="btn-primary" href="download/windows/">Download .exe</a>
+            <h3>Windows</h3>
+            <p>For Windows 10 &amp; 11.</p>
+            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+              <a class="btn-primary" href="download/windows/">Download for Windows</a>
             </div>
-            <div class="code-block">irm https://beet.natds.com/install.ps1 | iex</div>
+            <details style="font-size: 12px; opacity: 0.85;">
+              <summary style="cursor: pointer;">PowerShell install (optional)</summary>
+              <div class="code-block" style="margin-top: 8px;">irm https://beet.natds.com/install.ps1 | iex</div>
+            </details>
           </div>
         </div>
       </div>

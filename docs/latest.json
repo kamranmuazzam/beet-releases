@@ -1,15 +1,15 @@
 {
-  "version": "0.0.3",
+  "version": "0.0.4",
   "mandatory": false,
-  "notes": "Beet v0.0.3 initial enterprise release for macOS and Windows.",
+  "notes": "Beet v0.0.4 with simpler controls, Firebase accounts & plans, Admin Panel, silent updates, and meeting reliability fixes.",
   "platforms": {
     "macosAarch64": {
-      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.3/Beet_0.0.3_aarch64.dmg",
-      "sha256": "84eea44ce478018364a9220e32b106707ced09dc3b6470b222ada11d43679dee"
+      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.4/Beet_0.0.4_aarch64.dmg",
+      "sha256": "2286b79531239b901d53f5d33293d1d4e57ce57443b646d17792bf582a287ed9"
     },
     "windowsX8664": {
-      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.3/Beet_0.0.3_x64-setup.exe",
-      "sha256": "82dfce29b72035c5adae595665d808e78f9ea34432ad500d88d9c7d361bb8596"
+      "url": "https://github.com/kamranmuazzam/beet-releases/releases/download/v0.0.4/Beet_0.0.4_x64-setup.exe",
+      "sha256": "c7ee2fb70e32fef36c594a899cc2fecf25f6cdf0e6abbe6d5feea87e125db592"
     }
   }
 }

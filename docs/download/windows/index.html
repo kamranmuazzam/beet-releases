@@ -16,9 +16,15 @@
         <div style="margin: 14px 0;">
           <a id="win-link" class="btn-primary" href="https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_x64-setup.exe">Download for Windows</a>
         </div>
-        <details style="font-size: 12px; opacity: 0.85;">
-          <summary style="cursor: pointer;">PowerShell install (optional)</summary>
-          <div class="code-block" style="margin-top: 8px;">irm https://beet.natds.com/install.ps1 | iex</div>
+        <details class="cli-details" style="margin-top: 16px;">
+          <summary>Install via Microsoft PowerShell</summary>
+          <div class="cmd-box" style="margin-top: 12px;">
+            <div class="cmd-bar">
+              <span>Windows · Microsoft PowerShell</span>
+              <button type="button" class="cmd-copy" onclick="navigator.clipboard && navigator.clipboard.writeText('irm https://beet.natds.com/install.ps1 | iex'); this.textContent='Copied'; var b=this; setTimeout(function(){b.textContent='Copy';},1800);">Copy</button>
+            </div>
+            <pre class="cmd-pre"><code>irm https://beet.natds.com/install.ps1 | iex</code></pre>
+          </div>
         </details>
       </div>
     </div>

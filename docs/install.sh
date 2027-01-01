@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Beet Interactive Installer, Updater, Repair & Uninstaller for macOS.
+# Beet Installer, Updater, Repair & Uninstaller for macOS (Terminal).
 #
 # Usage:
 #   curl -fsSL https://beet.natds.com/install.sh | bash
@@ -70,7 +70,7 @@ show_beet_logo() {
   printf '  %s██╔══██╗ ██╔══╝   ██╔══╝      ██║   %s\n' "$C_MAGENTA" "$C_RESET"
   printf '  %s██████╔╝ ███████╗ ███████╗    ██║   %s\n' "$C_MAGENTA" "$C_RESET"
   printf '  %s╚═════╝  ╚══════╝ ╚══════╝    ╚═╝   %s\n' "$C_MAGENTA" "$C_RESET"
-  printf '  %sBeet Enterprise Meetings  —  macOS Installer & Maintenance%s\n\n' "$C_DIM" "$C_RESET"
+  printf '  %sBeet  —  Mac Installer & Updater%s\n\n' "$C_DIM" "$C_RESET"
 }
 
 glyph_spec() {

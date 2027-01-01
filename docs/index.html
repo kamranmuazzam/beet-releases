@@ -73,27 +73,39 @@
           <div class="card">
             <h3>Mac</h3>
             <p>For Mac computers with Apple Silicon.</p>
-            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+            <div style="display: flex; gap: 8px;">
               <a class="btn-primary" href="download/mac/">Download for Mac</a>
             </div>
-            <details style="font-size: 12px; opacity: 0.85;">
-              <summary style="cursor: pointer;">Terminal install (optional)</summary>
-              <div class="code-block" style="margin-top: 8px;">curl -fsSL https://beet.natds.com/install.sh | bash</div>
-            </details>
           </div>
 
           <div class="card">
             <h3>Windows</h3>
             <p>For Windows 10 &amp; 11.</p>
-            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+            <div style="display: flex; gap: 8px;">
               <a class="btn-primary" href="download/windows/">Download for Windows</a>
             </div>
-            <details style="font-size: 12px; opacity: 0.85;">
-              <summary style="cursor: pointer;">PowerShell install (optional)</summary>
-              <div class="code-block" style="margin-top: 8px;">irm https://beet.natds.com/install.ps1 | iex</div>
-            </details>
           </div>
         </div>
+
+        <details class="cli-details">
+          <summary>Install from Terminal (macOS) or Microsoft PowerShell (Windows)</summary>
+          <div class="cli-grid">
+            <div class="cmd-box">
+              <div class="cmd-bar">
+                <span>macOS · Terminal</span>
+                <button type="button" class="cmd-copy" data-copy="curl -fsSL https://beet.natds.com/install.sh | bash">Copy</button>
+              </div>
+              <pre class="cmd-pre"><code>curl -fsSL https://beet.natds.com/install.sh | bash</code></pre>
+            </div>
+            <div class="cmd-box">
+              <div class="cmd-bar">
+                <span>Windows · Microsoft PowerShell</span>
+                <button type="button" class="cmd-copy" data-copy="irm https://beet.natds.com/install.ps1 | iex">Copy</button>
+              </div>
+              <pre class="cmd-pre"><code>irm https://beet.natds.com/install.ps1 | iex</code></pre>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
   </main>
@@ -116,6 +128,18 @@
         btn.href = "download/mac/";
         btn.textContent = "Download for Mac";
       }
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var text = btn.getAttribute("data-copy");
+          var orig = btn.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              btn.textContent = "Copied";
+              setTimeout(function () { btn.textContent = orig; }, 1800);
+            });
+          }
+        });
+      });
       fetch("latest.json")
         .then(function (r) { return r.json(); })
         .then(function (d) {

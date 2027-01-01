@@ -1,19 +1,16 @@
 <#
 .SYNOPSIS
-  Beet Enterprise Meetings Interactive Installer, Updater, Repair & Uninstaller for Windows.
+  Beet Installer, Updater, Repair & Uninstaller for Windows (Microsoft PowerShell).
 
 .USAGE
-  # Automatic zero-click install / update (Command Prompt or PowerShell, non-admin works):
-  powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://beet.natds.com/install.ps1 | iex"
-
-  # PowerShell shorthand:
+  # Install or update Beet in Microsoft PowerShell (no admin needed):
   irm https://beet.natds.com/install.ps1 | iex
 
   # Optional actions (repair / uninstall / interactive menu / status):
   $env:BEET_ACTION = 'repair'; irm https://beet.natds.com/install.ps1 | iex
   $env:BEET_ACTION = 'menu'; irm https://beet.natds.com/install.ps1 | iex
 
-  # Local file execution:
+  # Local execution:
   .\scripts\install.ps1 -Action auto|install|update|repair|uninstall|status|menu [-Yes] [-NoLaunch] [-PurgeData]
 #>
 param(
@@ -85,7 +82,7 @@ function Show-BeetLogo {
     }
     Write-Host $sb.ToString() -ForegroundColor Magenta
   }
-  Write-Host '  Beet Enterprise Meetings  -  Windows Installer & Maintenance' -ForegroundColor DarkGray
+  Write-Host '  Beet  -  Windows Installer & Updater' -ForegroundColor DarkGray
   Write-Host ''
 }
 

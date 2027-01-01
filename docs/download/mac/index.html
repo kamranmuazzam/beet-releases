@@ -16,9 +16,15 @@
         <div style="margin: 14px 0;">
           <a id="mac-link" class="btn-primary" href="https://github.com/kamranmuazzam/beet-releases/releases/latest/download/Beet_aarch64.dmg">Download for Mac</a>
         </div>
-        <details style="font-size: 12px; opacity: 0.85;">
-          <summary style="cursor: pointer;">Terminal install (optional)</summary>
-          <div class="code-block" style="margin-top: 8px;">curl -fsSL https://beet.natds.com/install.sh | bash</div>
+        <details class="cli-details" style="margin-top: 16px;">
+          <summary>Install via macOS Terminal</summary>
+          <div class="cmd-box" style="margin-top: 12px;">
+            <div class="cmd-bar">
+              <span>macOS · Terminal</span>
+              <button type="button" class="cmd-copy" onclick="navigator.clipboard && navigator.clipboard.writeText('curl -fsSL https://beet.natds.com/install.sh | bash'); this.textContent='Copied'; var b=this; setTimeout(function(){b.textContent='Copy';},1800);">Copy</button>
+            </div>
+            <pre class="cmd-pre"><code>curl -fsSL https://beet.natds.com/install.sh | bash</code></pre>
+          </div>
         </details>
       </div>
     </div>
